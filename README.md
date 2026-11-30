@@ -2,7 +2,7 @@
 
 <img alt="Snowflake, GitHub, dbt and Streamlit" src="docs/images/logo-banner.svg">
 
-By Daniel Jimenez. I last checked the facts on 30 November 2026.
+By Daniel Jimenez. Facts checked on 30 November 2026.
 
 Snowflake now has Git in Workspaces, DCM Projects, dbt Projects on Snowflake and CoCo, and its documentation explains each of them on its own. I wrote this guide to put them together: how a change gets from someone's editor to PROD, and which user and role every step runs as. Everyone works in their own way (para gustos, colores), so take what fits your team and leave the rest.
 
