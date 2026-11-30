@@ -18,7 +18,7 @@ I set it out as a ladder. Find the rung your team is on, read that page, and mov
 
 I assume an AI agent writes most of this code: CoCo in Snowsight, or whichever agent your company approved in your editor. Agents build. They can write anything a developer writes and run it wherever that developer's role reaches in DEV. People decide and approve: a person reviews every pull request and approves every PROD deploy, and no agent sits in a session that can change QA or PROD. Each page says what to hand to an agent and what to keep, and [working with AI agents](docs/working-with-ai.md) covers what cuts across the rungs.
 
-> This is a work in progress and a personal project, with no connection to my employer, Snowflake or GitHub. Snowflake's tools here are new and change every few months, so the pages will change too. If something doesn't work the way a page says, please open an issue so I can fix it.
+> This is a work in progress and a personal project, with no connection to my employer, Snowflake or GitHub. Snowflake's tools here are new and change every few months, so the pages will change too. Issues, pull requests and comments are switched off, but you're welcome to fork it and copy whatever is useful, under the licence below.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/maturity-ladder-dark.svg">
